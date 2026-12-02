@@ -1,6 +1,8 @@
 # Sage
 
-A responsive, static Progressive Web App for exploring selected clinical guideline references for clinician decision support. Built with React, TypeScript, Vite, Tailwind CSS, shadcn-style Radix UI primitives, and Fuse.js. Live at [machaalanimd.github.io/sage](https://machaalanimd.github.io/sage/); no backend, paid service, or API key is needed.
+> **Moved:** This earlier prototype at `machaalanimd.github.io/sage` now redirects to [marcmachaalani.com/projects/sage/](https://marcmachaalani.com/projects/sage/).
+
+A responsive, static Progressive Web App for exploring selected clinical guideline references for clinician decision support. Built with React, TypeScript, Vite, Tailwind CSS, shadcn-style Radix UI primitives, and Fuse.js. Formerly at [machaalanimd.github.io/sage](https://machaalanimd.github.io/sage/), now superseded by [marcmachaalani.com/projects/sage/](https://marcmachaalani.com/projects/sage/); no backend, paid service, or API key is needed.
 
 **Prototype, not clinically validated. Clinical validation has not been completed.** Source-specific access dates are retained; the most recent society review was checked November 3, 2026. This is a selected snapshot and does not claim comprehensive or perpetually current coverage.
 
